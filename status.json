@@ -1,0 +1,11 @@
+{
+  "name": "CameraExposureKit",
+  "note": "本地完成待发布：去重 web 搜索 GitHub 精确名 cameraexposurekit 无同名仓库（仅 CameraKit 等近名），保留原名；本地全部 status.json 无摄影曝光功能重复；45/45 测试全过（含全新复制目录复跑）；三语 README + MIT；3 条 Angular 提交（feat/test/docs），无远程、未推送、未用令牌",
+  "progress": 100,
+  "slug": "cameraexposurekit",
+  "stage": "待发布",
+  "tests_passed": 45,
+  "tests_total": 45,
+  "topic": "摄影曝光计算（EV、等效曝光、ND 滤镜、景深、焦距视角、安全快门、CLI）",
+  "updated_at": "2026-12-30T13:51:18+08:00"
+}
